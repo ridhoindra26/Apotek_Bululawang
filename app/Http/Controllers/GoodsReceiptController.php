@@ -16,7 +16,7 @@ use Illuminate\Validation\Rule;
 
 class GoodsReceiptController extends Controller
 {
-    private const RECEIVER_EMPLOYEE_IDS = [4, 8, 14, 16, 17, 20, 31, 32, 35, 40, 44];
+    private const RECEIVER_EMPLOYEE_IDS = [4, 8, 14, 16, 17, 20, 31, 32, 35, 40, 44, 49, 50];
 
     public function index(Request $request)
     {
